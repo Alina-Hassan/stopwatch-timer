@@ -1,0 +1,51 @@
+body{
+    background-color:rgb(33, 217, 217);
+}
+.circle{
+    width: 500px;
+    height: 400px;
+    background-color: white;
+    border-radius: 15px;
+    position: relative;
+
+    bottom: -100px;
+   box-shadow: 3px 5px 7px rgb(46, 46, 46);
+}
+.head{
+    font-family: 'Courier New', Courier, monospace;
+   text-align: center;
+   font-size: 40px;
+}
+.main{
+    position: relative;
+    bottom:-90px;
+
+}
+#stopWatch{
+    font-size: 50px;
+    margin-top:-50px;
+}
+button{
+    width: 100px;
+    height: 50px;
+    border-radius: 10px;
+    font-size: 20px;
+    background-color:rgb(196, 249, 249) ;
+    border: none;
+}
+.start{
+    background-color: rgb(4, 201, 4);
+ font-weight: bold;
+ border:2px solid  rgb(2, 153, 2);
+
+}
+.reset{
+    background-color: yellow;
+ font-weight: bold;
+ border: 3px solid  rgb(212, 212, 14) ;
+}
+.stops{
+    background-color: red;
+     font-weight: bold;
+     border:3px solid rgb(214, 4, 4);
+}
